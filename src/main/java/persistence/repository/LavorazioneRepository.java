@@ -1,4 +1,10 @@
 package persistence.repository;
 
-public class LavorazioneRepository {
+import io.quarkus.hibernate.orm.panache.PanacheRepository;
+import io.quarkus.hibernate.orm.panache.PanacheRepositoryBase;
+import jakarta.enterprise.context.ApplicationScoped;
+import persistence.entity.Lavorazione;
+
+@ApplicationScoped
+public class LavorazioneRepository implements PanacheRepositoryBase<Lavorazione, Integer> {
 }
